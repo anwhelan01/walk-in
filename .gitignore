@@ -39,3 +39,7 @@ AGENTS.project.md
 
 # generated
 *.tsbuildinfo
+
+# Hermes personal overrides
+AGENTS.override.md
+.hermes/*.local.yaml
