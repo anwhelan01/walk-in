@@ -1,5 +1,21 @@
 # Walk-In
 
+<div align="center">
+
+<p align="center">
+  <img src="public/og.jpg" alt="Walk-In" width="100%" />
+</p>
+
+<p>
+  <a href="https://hermes-agent.nousresearch.com/docs/user-guide/bot-mode"><img src="https://img.shields.io/badge/Hermes-Bot_Mode-6d28d9?style=for-the-badge&labelColor=0a0a0a" alt="Hermes Bot Mode" /></a>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&labelColor=0a0a0a&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/license-MIT-fbbf24?style=for-the-badge&labelColor=0a0a0a" alt="MIT" />
+  <img src="https://img.shields.io/badge/public-111111?style=for-the-badge&labelColor=0a0a0a" alt="public" />
+</p>
+
+</div>
+
+
 **The field kit for the 33 million.**
 
 Walk into a small business. Find the leak. Fit a crew of agents that close the loop from data → insight → action. Dry-run it on their Tuesday. Leave a quote priced on recovered hours.
@@ -122,3 +138,29 @@ docs/               this documentation
 MIT. See [LICENSE](LICENSE).
 
 You keep the prompts, the SOPs, and the logs. Walk-In is a field kit, not a hostage login.
+
+---
+
+## Hermes Bot Mode
+
+This desk is a named [Hermes](https://hermes-agent.nousresearch.com/) Bot — own model slot, memory, skills, routines, and `@mentions`.
+
+```bash
+# once
+curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash
+
+# this repo
+./scripts/install-hermes-bot.sh
+hermes -p walk-in chat
+```
+
+In Hermes Desktop the Bot lands under **Bots**. Type `@walk-in` from any chat; group it with the rest of the k3ss roster (`revenue, desks`).
+
+| File | Role |
+| --- | --- |
+| [`AGENTS.md`](AGENTS.md) | Project harness Hermes loads at session start |
+| [`.hermes/SOUL.md`](.hermes/SOUL.md) | Bot personality |
+| [`.hermes/bot.yaml`](.hermes/bot.yaml) | Roster, skills, groups |
+| [`.hermes/skills/walk-in/SKILL.md`](.hermes/skills/walk-in/SKILL.md) | Portable skill |
+
+Docs: [Bot Mode](https://hermes-agent.nousresearch.com/docs/user-guide/bot-mode) · [Context files](https://hermes-agent.nousresearch.com/docs/user-guide/features/context-files) · [Skills](https://hermes-agent.nousresearch.com/docs/user-guide/features/skills)

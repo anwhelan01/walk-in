@@ -1,0 +1,21 @@
+name: walk-in
+title: Walk-In
+description: "The field kit for the 33 million. Walk in, fit the agents, leave a quote."
+avatar:
+  silhouette: round
+  color: sky
+soul: SOUL.md
+skills:
+  - walk-in
+toolsets:
+  - terminal
+  - web
+groups:
+  - revenue
+  - desks
+mentions:
+  - mint
+  - nightshift
+  - rae
+agent:
+  bot_mode_protocol: true
